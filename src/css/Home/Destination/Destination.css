@@ -1,0 +1,152 @@
+.destination{
+    display: flex;
+    background-color: #FEF9F3;
+    height: 800px;
+    align-items: center;
+    margin-top: 100px;
+}
+/* destination 1 */
+.destination-contain-1{
+    flex: 1;
+    bottom: -100;
+    left: -50px;
+    position: relative;
+}
+.destination-card-box{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.destination-card{
+    width: 250px;
+    height: 400px;
+    background-color: #C4C4C4;
+    border-radius: 20px;
+    color: #ffff;
+    padding: 20px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+.destination-card>h3{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 32px;
+    display: flex;
+    flex-direction: column;
+}
+.destination-card>h3>span{
+    color: #EAEAEA;
+    font-size: 18px;
+    font-weight: 400;
+}
+.destination-score{
+    font-size: 18px;
+    font-weight: 600;
+}
+/* style card 1 */
+.destination-card-1-1{
+    transform: translate(100%,-100px);
+    position: relative;
+    transition: all 1s ease;
+}
+.destination-card-1-2{
+    transform: translate(100%,0);
+    position: relative;
+    transition: all 1s ease;
+}
+.destination-card-1-3{
+    opacity: 0;
+    transition: all 1s ease;
+}
+/* style card 2 */
+.destination-card-2-1{
+    position: relative;
+    transition: all 1s ease;
+}
+.destination-card-2-2{
+    transform: translate(0,-100px);
+    position: relative;
+    transition: all 1s ease;
+}
+.destination-card-2-3{
+    position: relative;
+    transition: all 1s ease;
+}
+/* style card 3 */
+.destination-card-3-1{
+    opacity: 0;
+    transition: all 1s ease;
+}
+.destination-card-3-2{
+    position: relative;
+    transition: all 1s ease;
+    transform: translate(-100%);
+}
+.destination-card-3-3{
+    transform: translate(-100%,-100px);
+    position: relative;
+    transition: all 1s ease;
+}
+/* destination-button-box */
+.destination-button-box{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    height: 80px;
+}
+.destination-button-box>button{
+    color: #FE5B3E;
+    margin: 10px;
+    padding: 10px;
+    background-color: #FEF9F3;
+    font-size: 20px;
+    border: none;
+    transition: all .5s ease;
+}
+/* left button */
+#destination-lbtn-2,
+#destination-lbtn-3{
+    font-size: 30px;
+    transition: all .5s ease;
+}
+/* right button */
+#destination-rbtn-1,
+#destination-rbtn-2{
+    font-size: 30px;
+    transition: all .5s ease;
+}
+button:hover{
+    cursor: pointer;
+}
+/* destination 2 */
+.destination-contain-2{
+    flex: 1;
+    max-width: 50%;
+    padding-left: 5%;
+    padding-right: 10%;
+}
+.destination-contain-2>h1{
+    max-width: 550px;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 68px;
+    color: #221314;
+}
+.destination-contain-2>p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 40px;
+    color: #625858;
+    max-width: 550px;
+}
+/* font family */
+.destination-contain-2>h1,
+.destination-card>h3,
+.destination-score{
+    font-family: "Poppins", sans-serif;
+}
+.destination-card>span,
+.destination-contain-2>p{
+    font-family: "DM Sans", sans-serif;
+} 

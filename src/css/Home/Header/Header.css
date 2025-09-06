@@ -1,0 +1,115 @@
+header{
+    padding: 20px 10%;
+    height: 700px;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    background-image:  linear-gradient(to top,#FCFEFFCC, #FFFFFF),url("../../../assets/Home//Header/BG.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+/* container box */
+.header-container{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    margin-top: 20px;
+}
+/* container 1 */
+.header-container-1{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.header-container-1>h1{
+    max-width: 500px;
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 110px;
+    color: #221314;
+    font-family: "Paytone One", sans-serif;
+}
+.header-container-1>p{
+    max-width: 480px;
+    font-weight: 400;
+    font-size: 20px;
+    color: #5A7184;
+    line-height: 40px;
+    margin-top: 30px;
+}
+/* container 2 */
+.header-container-2{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header-mars-bg{
+    position: relative;
+    width: fit-content;
+    text-align: center;
+}
+.header-mars-bg>img{
+    max-width: 400px;
+    width: 80%;
+} 
+/* header search */
+.header-mountain{
+    min-height: 150px;
+    width: 30%;
+    min-width: 100px;
+    max-width: 120px;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    background-color: #ffff;
+    box-shadow: 0 9px 15px 0 #0000000F;
+    border-radius: 10px;
+    position: absolute;
+    top: 20%;
+    left: -5%;
+}
+.header-mountain>img{
+    width: 100%;
+    height: 75px;
+    background-color: #C4C4C4;
+    border-radius: 8px;
+}
+.header-mountain>h4{
+    font-size: 10px;
+    font-weight: 500;
+    color: #221314;
+    font-family: "DM Sans", sans-serif;
+    text-align: start;
+    padding: 0 5px;
+}
+.header-mountain-image{
+    width: 100%;
+    height: 25px;
+    position: relative;
+}
+.header-mountain-image>img{
+    width: 25px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    background-color: #C4C4C4;
+    border: .3px solid white;
+    position: absolute;
+}
+
+.mountain-image-0{
+    left: 8%;
+}
+.mountain-image-1{
+    left: 25%;
+}
+.mountain-image-2{
+    left: 43%;
+}
+.mountain-image-3{
+    left: 60%;
+}

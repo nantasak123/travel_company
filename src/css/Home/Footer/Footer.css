@@ -1,0 +1,70 @@
+footer{
+    background-image: linear-gradient(#FFFFFF,#FFFFFF99),url("../../../assets/Home/Footer/bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 800px;
+    padding: 0 10%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+footer>h2{
+    max-width: 350px;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 68px;
+    color: #221314;
+}
+.footer-email{
+    max-width: 500px;
+    background-color: #FFFFFF;
+    box-shadow: 10px 30px 40px 0 #9EA1A040;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    padding-right: 10px;
+    margin-top: 50px;
+}
+.footer-email>input{
+    flex: 1;
+    border: none;
+    height: 80%;
+    font-size: 16px;
+    font-weight: 500;
+    color: #A8A8A8;
+}
+.footer-logo{
+    width: 100px;
+    margin-top: 100px;
+}
+.footer-copyright{
+    margin-top: 10px;
+    display: flex;
+    max-width: 600px;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-copyright>p{
+    font-weight: 500;
+    font-size: 18px;
+    color: #221314;
+}
+.footer-copyright-social>a>img{
+    background-color: #E2E2EA;
+    width: 40px;
+    height: 40px;
+    padding: 10px;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+/* font family */
+footer>h2{
+    font-family: "Poppins", sans-serif;
+}
+footer{
+    font-family: "DM Sans", sans-serif;
+}

@@ -1,0 +1,12 @@
+.button{
+    background: linear-gradient( to bottom, #FE5B3E,#FE7B49);
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+}
+.button:hover{
+    cursor: pointer;
+}

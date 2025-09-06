@@ -1,0 +1,30 @@
+.nav-bar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "DM Sans", sans-serif;
+}
+.nav-bar-list{
+    display: flex;
+    gap: 5px;
+    width: 50%;
+    justify-content: space-around;
+    max-width: 450px;
+}
+.nav-menu{
+    text-decoration: none;
+    color: #A8A8A8;
+    font-size: 18px;
+    font-weight: 500;
+}
+.nav-page{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.nav-page>hr{
+    border: none;
+    border-bottom: 2px solid #FF6525;
+    width: 90%;
+}
