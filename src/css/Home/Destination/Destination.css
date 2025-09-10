@@ -150,3 +150,68 @@ button:hover{
 .destination-contain-2>p{
     font-family: "DM Sans", sans-serif;
 } 
+/* mobile style */
+@media (max-width:450px){
+    .destination{
+        flex-direction: column;
+        height: fit-content;
+        padding: 0 5%;
+        align-items: start;
+        gap: 30px;
+    }
+    .destination-contain-2{
+        order: 1;
+        max-width: 100%;
+    }
+    .destination-contain-2>h1{
+        max-width: 300px;
+        font-size: 24px;
+        line-height: 34px;
+    }
+    .destination-contain-1{
+        order: 2;
+        width: 100%;
+        right: auto;
+        left: auto;
+    }
+    .destination-card-box{
+        width: 100%;
+    }
+    .destination-card{
+        width: 90%;
+        max-width: 300px;
+    }
+    /* style card 1 */
+    .destination-card-1-1{
+        position: relative;
+        transform: translate(0,0);
+    }
+    .destination-card-1-2{
+        display: none;
+    }   
+    .destination-card-1-3{
+        display: none;
+    }   
+    /* style card 2 */
+    .destination-card-2-1{
+        display: none;
+    }
+    .destination-card-2-2{
+        transform: translate(0,0);
+        position: relative;
+    }
+    .destination-card-2-3{
+        display: none;
+    }
+        /* style card 3 */
+    .destination-card-3-1{
+        display: none;
+    }
+    .destination-card-3-2{
+        display: none;
+    }   
+    .destination-card-3-3{
+        position: relative;
+        transform: translate(0,0);
+    }  
+}

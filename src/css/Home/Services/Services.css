@@ -68,3 +68,31 @@
 .services-card>p{
     font-family: "DM Sans", sans-serif;
 }
+/* mobile screen */
+@media (max-width: 450px){
+    .services{
+        padding: 0 5%;
+    }
+    .services-title>h2{
+        font-size: 24px;
+        line-height: 34px;
+        max-width: 220px;
+    }
+    .services-link>span{
+        display: none;
+    }
+    .services-contain{
+        flex-direction: column;
+        align-items: center;
+    }
+    .services-card{
+        max-width: 100%;
+        width: 100%;
+        border-radius: 20px;
+    }
+    .services-index-1,
+    .services-index-2,
+    .services-index-3{
+        display: none;
+    }
+}

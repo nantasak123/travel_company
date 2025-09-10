@@ -2,11 +2,18 @@
 import "../../../css/Home/Packages/Packages.css"
 // image file 
 import location from "../../../assets/Home/Packages/location.svg"
-
+import star from "../../../assets/Home/Packages/star.svg"
 // component
 import {Button} from "../add-on/Button.jsx"
 
+function scoreStar(score){
+    return (
+        [...Array(score)].map(() => {return <img src={star}/>})
+    )
+}
+
 function packagesCard(item,index){
+
     return (
         <div className={`packages-card card-${index}`}>
             <div className="packages-card-image">
@@ -22,8 +29,11 @@ function packagesCard(item,index){
                     </h4>
                 </div>
                 <div className="package-score">
-                    <span>*</span>
-                    <span>*</span>
+                    <span>
+                        {
+                            scoreStar(item.score)
+                        }
+                    </span>
                 </div>
             </div>
         </div>
@@ -37,19 +47,22 @@ function Packages(){
             image:"",
             price:599,
             location:"Eiffel Tower",
-            stay:"5d - 4n"
+            stay:"5d - 4n",
+            score:5
         },
         {
             image:"",
             price:480,
             location:"Big Bear Lake",
-            stay:"5d - 4n"
+            stay:"5d - 4n",
+            score:3
         },
         {
             image:"",
             price:550,
             location:"Colorado Springs",
-            stay:"5d - 4n"
+            stay:"5d - 4n",
+            score:4
         }
     ]
 

@@ -28,3 +28,46 @@
     border-bottom: 2px solid #FF6525;
     width: 90%;
 }
+.mobile-close{
+    display: none;
+}
+/* mobile screen */
+@media (max-width:450px){
+    .nav-bar-list+button{
+        display: none;
+    }
+    .nav-bar{
+        position: relative;
+    }
+    .nav-bar-list{
+        flex-direction: column;
+        position: absolute;
+        right: 0;
+        top: 80%;
+        background-color: dimgray;
+        box-shadow: 1px 1px 20px 1px #ffffff64;
+        border-radius: 5px;
+        padding: 20px;
+        z-index: 20;
+        text-align: center;
+        gap: 10px;
+    }
+    .nav-menu{
+        color: #A8A8A8;
+    }
+    .nav-menu:hover{
+        color: black;
+    }
+    .nav-menu>hr{
+        display: none;
+    }
+    .nav-bar>button{
+        border: none;
+    }
+    .nav-menu-open{
+        display: flex;
+    }
+    .nav-menu-close{
+        display: none;
+    }
+}

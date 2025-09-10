@@ -8,9 +8,9 @@ import bike from "../../../assets/Home/Services/bike.svg"
 // css file
 import "../../../css/Home/Services/Services.css"
 
-function servicesCard(item){
+function servicesCard(item,index){
     return(
-        <div className="services-card">
+        <div className={`services-card services-index-${index}`}>
             <img src={item.image} alt="" />
             <h3>{item.title}</h3>
             <p>{item.properties} properties</p>
@@ -48,7 +48,9 @@ function Services(){
                 <h2>
                     Start Your Vacation with Lost of Services!
                 </h2>
-                <Link className="services-link">View All Services →</Link>
+                <Link className="services-link">
+                    View All<span>Services</span> →
+                </Link>
             </div>
             <div className="services-contain">
                 {

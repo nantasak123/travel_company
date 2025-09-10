@@ -64,3 +64,19 @@
 .places-country>p{
     font-family: "DM Sans", sans-serif;
 }
+/* mobile style */
+@media (max-width:450px){
+    .places{
+        margin-top: 30px;
+        gap: 30px;
+    }
+    .places>h1{
+        font-size: 24px;
+        line-height: 34px;
+        max-width: 250px;
+    }
+    .places-country h3,
+    .places-country p{
+        display: none;
+    }
+}

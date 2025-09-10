@@ -1,6 +1,6 @@
 header{
     padding: 20px 10%;
-    height: 700px;
+    min-height: 700px;
     background-color: red;
     display: flex;
     flex-direction: column;
@@ -112,4 +112,32 @@ header{
 }
 .mountain-image-3{
     left: 60%;
+}
+/* mobile screen */
+@media (max-width:450px){
+    header{
+        padding: 5%;
+    }
+    .header-container{
+        flex-direction: column;
+    }
+    .header-container-2{
+        order: 1;
+        margin: 40px 0;
+    }
+    .header-container-1{
+        order: 2;
+        width: 100%;
+        align-items: start;
+    }
+    .header-container-1>h1{
+        font-size: 30px;
+        line-height: 40px;
+        max-width: 150px;
+    }
+    .header-container-1>p{
+        font-size: 18px;
+        line-height: 36px;
+        max-width: 320px;
+    }
 }
