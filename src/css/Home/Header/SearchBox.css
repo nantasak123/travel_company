@@ -1,7 +1,7 @@
 .header-search{
     background-color: #ffff;
     position: absolute;
-    bottom: -50px;
+    bottom: -30px;
     right: 5%;
     display: flex;
     justify-content: space-between;
@@ -10,7 +10,7 @@
     height: 100px;
     align-items: center;
     border-radius: 20px;
-    box-shadow: 10px 30px 40px 0 #9EA1A01A;
+    box-shadow: 5px 5px 10px 0 #00000013;
     padding: 0 3%;
 }
 .header-search-box{
