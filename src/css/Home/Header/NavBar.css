@@ -13,19 +13,19 @@
 }
 .nav-menu{
     text-decoration: none;
-    color: #A8A8A8;
-    font-size: 18px;
-    font-weight: 500;
+    color: var(--font-color-base-2);
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-medium);
 }
 .nav-page{
-    color: black;
+    color: var(--font-color-base-3);
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 .nav-page>hr{
     border: none;
-    border-bottom: 2px solid #FF6525;
+    border-bottom: 2px solid var(--font-color-base-4);
     width: 90%;
 }
 .mobile-close{
@@ -53,10 +53,10 @@
         gap: 10px;
     }
     .nav-menu{
-        color: #A8A8A8;
+        color: var(--font-color-base-2);
     }
     .nav-menu:hover{
-        color: black;
+        color: var(--font-color-base-3);
     }
     .nav-menu>hr{
         display: none;

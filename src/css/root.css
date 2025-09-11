@@ -1,0 +1,33 @@
+:root{
+    /* font size */
+    --font-size-large: 48px;
+    --font-size-medium: 30px;
+    --font-size-smaller: 24px;
+    --font-size-small: 18px;
+    --font-size-smallest: 16px;
+    --font-size-paragraph: 20px;
+    /* font weight */
+    --font-weight-bold: 700;
+    --font-weight-bold-less: 600;
+    --font-weight-medium: 500;
+    --font-weight-thin: 400;
+    /* font color */
+    --font-color-base-1: #221314;
+    --font-color-base-2: #A8A8A8;
+    --font-color-base-3: black;
+    --font-color-base-4: #FF6525;
+    --font-color-paragraph: #5A7184;
+    /* BG color */
+    --bg-color-base-1: #C4C4C4;
+    --bg-color-base-2: white;
+    --bg-color-base-3: #FEF9F3;
+}
+@media (max-width:450px){
+    :root{
+    /* font size */
+    --font-size-large: 30px;
+    --font-size-medium: 24px;
+    --font-size-smaller: 20px;
+    --font-size-paragraph: 18px;
+    }
+}

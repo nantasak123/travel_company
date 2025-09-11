@@ -5,10 +5,10 @@
     align-items: center;
 }
 .packages>h1{
-    font-size: 48px;
-    font-weight: 700;
+    font-size: var(--font-size-large);
+    font-weight: var(--font-weight-bold);
     line-height: 68px;
-    color: #221314;
+    color: var(--font-color-base-1);
     max-width: 400px;
     text-align: center;
 }
@@ -35,7 +35,7 @@
     aspect-ratio: 1/1.5;
     max-height: 380px;
     border-radius: 20px;
-    background-color: #C4C4C4;
+    background-color: var(--bg-color-base-1);
 }
 .packages-card-image>img:hover{
     box-shadow: 0px 0px 30px 0 #fe5b3e63;
@@ -45,10 +45,10 @@
     position: absolute;
     right: 20px;
     top: 20px;
-    font-size: 30px;
-    font-weight: 600;
+    font-size: var(--font-size-medium);
+    font-weight: var(--font-weight-bold-less);
     line-height: 32px;
-    color: #ffff;
+    color: var(--bg-color-base-2);
 }
 /* packages crad detail */
 .packages-detail{
@@ -61,17 +61,17 @@
     gap: 10px;
 }
 .package-location>h4{
-    font-weight: 600;
-    font-size: 24px;
+    font-weight: var(--font-weight-bold-less);
+    font-size: var(--font-size-smaller);
     line-height: 32px;
     letter-spacing: .2px;
-    color: #221314;
+    color: var(--font-color-base-1);
 }
 .package-location>h4>p{
-    font-size: 16px;
-    font-weight: 400;
+    font-size: var(--font-size-smallest);
+    font-weight: var(--font-weight-thin);
     line-height: 28px;
-    color: #5A7184;
+    color: var(--font-color-paragraph);
 }
 .card-1{
     position: relative;
@@ -89,7 +89,7 @@
         padding: 0 5%;
     }
     .packages>h1{
-        font-size: 24px;
+        font-size: var(--font-size-medium);
         line-height: 34px;
         max-width: 200px;
     }

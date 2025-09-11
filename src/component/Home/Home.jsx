@@ -8,6 +8,7 @@ import Places from "./Places/Places";
 import Footer from "./Footer/Footer";
 // css file
 import "../../css/Home/Home.css"
+import "../../css/root.css"
 
 function Home(){
     return(
