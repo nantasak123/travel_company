@@ -12,14 +12,14 @@ footer{
 
 footer>h2{
     max-width: 350px;
-    font-size: 48px;
-    font-weight: 700;
+    font-size: var(--font-size-large);
+    font-weight: var(--font-weight-bold);
     line-height: 68px;
-    color: #221314;
+    color: var(--font-color-base-1);
 }
 .footer-email{
     max-width: 500px;
-    background-color: #FFFFFF;
+    background-color: var(--bg-color-base-2);
     box-shadow: 10px 30px 40px 0 #9EA1A040;
     border-radius: 20px;
     display: flex;
@@ -34,8 +34,8 @@ footer>h2{
     border: none;
     height: 80%;
     font-size: 16px;
-    font-weight: 500;
-    color: #A8A8A8;
+    font-weight: var(--font-weight-medium);
+    color: var(--font-color-base-2);
 }
 .footer-logo{
     width: 100px;
@@ -49,9 +49,9 @@ footer>h2{
     align-items: center;
 }
 .footer-copyright>p{
-    font-weight: 500;
-    font-size: 18px;
-    color: #221314;
+    font-weight: var(--font-weight-medium);
+    font-size: var(--font-size-small);
+    color: var(--font-color-base-1);
 }
 .footer-copyright-social>a>img{
     background-color: #E2E2EA;
@@ -76,7 +76,7 @@ footer{
         padding: 30px 5%;
     }
     footer>h2{
-        font-size: 30px;
+        font-size: var(--font-size-large);
         line-height: 40px;
         max-width: 250px;
     }

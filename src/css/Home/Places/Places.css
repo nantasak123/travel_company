@@ -7,10 +7,10 @@
 }
 .places>h1{
     max-width: 550px;
-    font-weight: 700;
-    font-size: 48px;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-large);
     line-height: 68px;
-    color: #221314;
+    color: var(--font-color-base-1);
 }
 .places-bg{
     width: 100%;
@@ -27,21 +27,21 @@
 }
 .places-country>img{
     width: 100%;
-    border: 5px solid #ffff;
+    border: 5px solid var(--bg-color-base-2);
     border-radius: 50%;
     box-shadow: 0 0 20px 0 rgba(0, 0, 0, 0.228);
 }
 .places-country>h3{
-    color: #221314;
-    font-weight: 600;
-    font-size: 24px;
+    color: var(--font-color-base-1);
+    font-weight: var(--font-weight-bold-less);
+    font-size: var(--font-size-smaller);
     line-height: 32px;
     letter-spacing: .2px;
 }
 .places-country>p{
-    color: #5A7184;
-    font-weight: 400;
-    font-size: 18px;
+    color: var(--font-color-paragraph);
+    font-weight: var(--font-weight-thin);
+    font-size: var(--font-size-small);
     line-height: 28px;
 }
 .places-box-0{
@@ -71,7 +71,7 @@
         gap: 30px;
     }
     .places>h1{
-        font-size: 24px;
+        font-size: var(--font-size-medium);
         line-height: 34px;
         max-width: 250px;
     }

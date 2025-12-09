@@ -1,6 +1,6 @@
 .destination{
     display: flex;
-    background-color: #FEF9F3;
+    background-color: var(--bg-color-base-3);
     height: 800px;
     align-items: center;
     margin-top: 100px;
@@ -20,29 +20,29 @@
 .destination-card{
     width: 250px;
     height: 400px;
-    background-color: #C4C4C4;
+    background-color: var(--bg-color-base-1);
     border-radius: 20px;
-    color: #ffff;
+    color: var(--bg-color-base-2);
     padding: 20px;
     display: flex;
     align-items: end;
     justify-content: space-between;
 }
 .destination-card>h3{
-    font-size: 18px;
-    font-weight: 600;
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-bold-less);
     line-height: 32px;
     display: flex;
     flex-direction: column;
 }
 .destination-card>h3>span{
     color: #EAEAEA;
-    font-size: 18px;
-    font-weight: 400;
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-thin);
 }
 .destination-score{
-    font-size: 18px;
-    font-weight: 600;
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-bold-less);
 }
 /* style card 1 */
 .destination-card-1-1{
@@ -96,24 +96,24 @@
     height: 80px;
 }
 .destination-button-box>button{
-    color: #FE5B3E;
+    color: var(--font-color-base-4);
     margin: 10px;
     padding: 10px;
-    background-color: #FEF9F3;
-    font-size: 20px;
+    background-color: var(--bg-color-base-3);
+    font-size: var(--font-size-paragraph);
     border: none;
     transition: all .5s ease;
 }
 /* left button */
 #destination-lbtn-2,
 #destination-lbtn-3{
-    font-size: 30px;
+    font-size: var(--font-size-medium);
     transition: all .5s ease;
 }
 /* right button */
 #destination-rbtn-1,
 #destination-rbtn-2{
-    font-size: 30px;
+    font-size: var(--font-size-medium);
     transition: all .5s ease;
 }
 button:hover{
@@ -128,16 +128,16 @@ button:hover{
 }
 .destination-contain-2>h1{
     max-width: 550px;
-    font-size: 48px;
-    font-weight: 700;
+    font-size: var(--font-size-large);
+    font-weight: var(--font-weight-bold);
     line-height: 68px;
-    color: #221314;
+    color: var(--font-color-base-1);
 }
 .destination-contain-2>p{
-    font-weight: 400;
-    font-size: 18px;
+    font-weight: var(--font-weight-thin);
+    font-size: var(--font-size-small);
     line-height: 40px;
-    color: #625858;
+    color: var(--font-color-paragraph);
     max-width: 550px;
 }
 /* font family */
@@ -165,7 +165,7 @@ button:hover{
     }
     .destination-contain-2>h1{
         max-width: 300px;
-        font-size: 24px;
+        font-size: var(--font-size-medium);
         line-height: 34px;
     }
     .destination-contain-1{

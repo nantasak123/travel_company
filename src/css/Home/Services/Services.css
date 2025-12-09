@@ -9,16 +9,16 @@
     justify-content: space-between;
 }
 .services-title>h2{
-    font-weight: 700;
-    font-size: 48px;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-large);
     line-height: 68px;
-    color: #221314;
+    color: var(--font-color-base-1);
     max-width: 550px;
 }
 .services-link{
-    font-weight: 700;
-    font-size: 18px;
-    color: #FE5B3E;
+    font-weight: var(--font-weight-bold);
+    font-size: var(--font-size-small);
+    color: var(--font-color-base-4);
     text-decoration: none;
 }
 /* services card */
@@ -42,17 +42,17 @@
     border-radius: 20px;
 }
 .services-card>h3{
-    font-size: 24px;
-    font-weight: 600;
+    font-size: var(--font-size-smaller);
+    font-weight: var(--font-weight-bold-less);
     line-height: 32px;
     letter-spacing: .2px;
-    color: #221314;
+    color: var(--font-color-base-1);
 }
 .services-card>p{
-    font-weight: 400;
-    font-size: 18px;
+    font-weight: var(--font-weight-thin);
+    font-size: var(--font-size-small);
     line-height: 28px;
-    color: #5A7184;
+    color: var(--font-color-paragraph);
 }
 .services-card:hover{
     cursor: pointer;
@@ -74,7 +74,7 @@
         padding: 0 5%;
     }
     .services-title>h2{
-        font-size: 24px;
+        font-size: var(--font-size-medium);
         line-height: 34px;
         max-width: 220px;
     }

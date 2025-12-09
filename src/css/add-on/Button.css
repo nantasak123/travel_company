@@ -3,7 +3,7 @@
     border: none;
     padding: 15px 25px;
     border-radius: 10px;
-    color: #fff;
+    color: var(--bg-color-base-2);
     font-size: 16px;
     font-weight: 700;
 }
